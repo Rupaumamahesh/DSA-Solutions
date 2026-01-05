@@ -75,7 +75,7 @@ I have categorized my solutions by data structure to demonstrate comprehensive c
 ---
 
 ## 🛠️ Tech Stack
-- **Language:** Java / C++
+- **Language:** Java 
 - **Concepts Covered:** Recursion, Pointers, Sorting, Searching, Complexity Analysis.
 
 ---
